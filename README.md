@@ -54,7 +54,7 @@ mindmap
 
 | Lecture | Topic | Video | Slides | Notes |
 |---|---|---|---|---|
-| 1 | What Are Agentic Systems | [Watch](https://youtu.be/DGI4vucR71w) | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | [Notes](./What%20Are%20Agentic%20Systems) |
+| 1 | What Are Agentic Systems | [Watch](https://youtu.be/DGI4vucR71w) | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) | [Notes](https://github.com/muqadasejaz/Agentic-AI-Engineering-AI-Agents-stanford-series-/tree/main/What%20are%20Agentic%20Systems) |
 | 2 | LLMs for Builders | [Watch](https://youtu.be/Vr1NzH8bT44) | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture02.pdf) | [Notes](./LLMs%20for%20Builders) |
 | 3 | Retrieval-Augmented Generation (RAG) | [Watch](https://youtu.be/psLc-46GqY0) | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture03.pdf) | [Notes](./Retrieval-Augmented%20Generation%20%28RAG%29) |
 | 4 | Tool Use and Function Calling | [Watch](https://youtu.be/s0S38lz6O7M) | [PDF](https://web.stanford.edu/class/cs329z/slides/lecture04.pdf) | Coming soon |
