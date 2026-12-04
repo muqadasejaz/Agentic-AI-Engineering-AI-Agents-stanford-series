@@ -156,8 +156,6 @@ Date:
 What I learned (10 bullets):
 Key terms (with my own definitions):
 Confusions (questions I still have):
-Mini build I did:
-One post idea (optional):
 ```
 
 ---
